@@ -4,6 +4,21 @@ ULTIMA ACTUALIZACION 14 Agosto
 ***
 ***
 
+# 18
+
+Primera clase de youtube jefe proy con kambam y ágil
+
+🌷 *Aún puedes INVITAR amigos familiares o colegas a unirse contigo a esta formación*
+
+👉 Si tienes una amig@, colega o familiar, invítala a sumarse 🌱
+Envíale este enlace: https://chat.whatsapp.com/I4dYxo0MhyAKSNQJZMMHEx
+ó agrégale a este grupo, para que así como tú, reciba toda la información.
+
+🎞️Y para que se ponga al día de la primera clase, aquí el enlace con la grabación:
+https://www.youtube.com/playlist?list=PLeQsEu52Ndtg @⁨todos⁩
+
+***
+
 # 17
 
 webinar tips y buenas prácticas para simplificar tareas, encontrar información más rápido y crear documentos profesionales con Adobe Acrobat
@@ -12,6 +27,8 @@ webinar tips y buenas prácticas para simplificar tareas, encontrar información
 
 Inscripción:
 https://www.instagram.com/p/DbuNn5AMXwH/?igsh=ZjllOXppa2tubzI2
+
+
 
 ***
 
