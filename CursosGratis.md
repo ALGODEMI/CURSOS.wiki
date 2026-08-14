@@ -1,18 +1,32 @@
-
-# 
-
-
-***
-
-
-# 
-
-
 ***
 ***
 ULTIMA ACTUALIZACION 14 Agosto
 ***
 ***
+
+
+
+# 8
+
+Curso arquitectura multiagente
+
+Martes, 18 de agosto · 🇲🇽 10h · 🇨🇴 11h · 🇦🇷 13h · 🇪🇸 18h
+
+https://www.instagram.com/p/DbspL0kAykA/?igsh=MTQ5ZmRqemtkOWt2MQ==
+
+***
+
+# 7
+
+Curso de auditor ISO 9001
+
+24 Agosto
+
+https://www.instagram.com/p/Db94H_rMEb9/?igsh=MWV3cmt3azU0anNqaQ==
+
+
+https://robla.pro/auditoria-interna-de-sistemas-integrados-de-gestion/?fbclid=Iwb21jcATqrCVwZG9mBGV4dG4DYWVtAjExAHNydGMGYXBwX2lkDDI1NjI4MTA0MDU1OAABHnP-uThiSWz1_VQbyRdd1mQIFbEYN3T0E6ScdcwSjpDU7UAvoe639j-eROeN_aem_rf6MADZ3HuBUwH1Y5taA5Q&utm_source=Instagram_Feed&utm_medium=ig&utm_campaign=%5BV1%5D%5B13%7C08%5D%5BSISTEMAS%20DE%20GESTION%5D%5BCHILE%5D%5BC%20LEADS%5D%5BCBO%5D%5B25-45%5D%5BANDROMEDA%5D&utm_term=%5BADVANTAGE%5D%5BCHILE%5D%5B25-45%5D%5BH%26M%5D&utm_content=AD%202%20TANDA%201%20AGOSTO&utm_id=120252105256010409
+
 
 # 6
 
