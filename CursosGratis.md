@@ -4,7 +4,90 @@ ULTIMA ACTUALIZACION 14 Agosto
 ***
 ***
 
+#
 
+webinar tips y buenas prácticas para simplificar tareas, encontrar información más rápido y crear documentos profesionales con Adobe Acrobat
+
+18 agosto
+
+Inscripción:
+https://www.instagram.com/p/DbuNn5AMXwH/?igsh=ZjllOXppa2tubzI2
+
+***
+
+#  16 Implementación de una estrategia con IA
+
+https://www.instagram.com/p/DblI23GsJhz/?igsh=Y25kYm54bmV1Y2Jo
+
+***
+
+# 15 Latam coaching network: En Emprendimiento para Coaches descubrirás cómo posicionar tu marca personal, conectar con más personas y desarrollar estrategias para vender y escalar tus servicios.
+
+18 y 19 de agosto
+
+https://www.instagram.com/p/Db9ZEfRA79b/?igsh=Ym51bXcxNGlqanlq
+
+***
+
+
+# 14 Iso 31000. Pensamiento basado en riesgo
+
+Viernes, 04 de septiembre de 2026
+
+https://www.instagram.com/p/Db4sF1wMvVj/?igsh=MWw5bHh0NnluanJuaQ==
+
+***
+
+# 13 Curso Porque migrar wmware a aws
+
+19 Agosto
+
+https://webinars.templet.io/escala/por-que-migrar-vmware-a-aws?fbclid=PAb21jcATqBgtwZG9mAmV4dG4DYWVtATAAYWRpZAGrN_2T1H1kc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGn43acx9lfB0u2nRr2SAAPvRazRo7lEETaKoANxGW6eld0Ijj0FGE-keKulZw_aem_1hZzULFpB6O_hDrWF5s7YQ&utm_campaign=webinar&utm_content=estatico&utm_id=120251166330250164&utm_medium=meta&utm_source=cpc&utm_term=vmware_aws_caso_real_tibio_latam
+
+***
+
+# 12 Curso de claude
+
+Este sábado. Elige tu horario.
+9:00 AM CDMX
+10:00 AM Colombia, Perú y Ecuador
+12:00 PM Argentina y Chile
+11:00 AM USA ET / 8:00 AM USA PT
+
+https://www.instagram.com/p/Db6Cw2qAPYV/?igsh=YnB3a2oxbTVzcXpx
+
+***
+
+# 11
+
+Webinar gratuito que tu infraestructura soporte ia
+
+20 de agosto, 2026
+
+https://www.instagram.com/p/DbuBblqs84U/?igsh=emViMmN0YTltYzBu
+
+***
+
+# 10
+
+Curso analisis estadistico
+
+Sábado, 29 agosto de 2026.
+Hora: 10:00 a.m. (hora de Chile).
+
+https://www.instagram.com/p/Db5HBANskx0/?igsh=eXN3YWljdGtxa3B0
+
+***
+
+# 9
+
+Curso data breach
+
+18 de agosto | 18:00 h (México)
+
+https://www.instagram.com/p/Db6BlnQMAgZ/?igsh=bm82NzcweWZxeHFi
+
+***
 
 # 8
 
