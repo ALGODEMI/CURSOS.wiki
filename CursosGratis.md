@@ -4,7 +4,7 @@ ULTIMA ACTUALIZACION 14 Agosto
 ***
 ***
 
-#
+# 17
 
 webinar tips y buenas prácticas para simplificar tareas, encontrar información más rápido y crear documentos profesionales con Adobe Acrobat
 
@@ -15,13 +15,17 @@ https://www.instagram.com/p/DbuNn5AMXwH/?igsh=ZjllOXppa2tubzI2
 
 ***
 
-#  16 Implementación de una estrategia con IA
+#  16 
+
+Implementación de una estrategia con IA
 
 https://www.instagram.com/p/DblI23GsJhz/?igsh=Y25kYm54bmV1Y2Jo
 
 ***
 
-# 15 Latam coaching network: En Emprendimiento para Coaches descubrirás cómo posicionar tu marca personal, conectar con más personas y desarrollar estrategias para vender y escalar tus servicios.
+# 15 
+
+Latam coaching network: En Emprendimiento para Coaches descubrirás cómo posicionar tu marca personal, conectar con más personas y desarrollar estrategias para vender y escalar tus servicios.
 
 18 y 19 de agosto
 
@@ -30,7 +34,9 @@ https://www.instagram.com/p/Db9ZEfRA79b/?igsh=Ym51bXcxNGlqanlq
 ***
 
 
-# 14 Iso 31000. Pensamiento basado en riesgo
+# 14 
+
+Iso 31000. Pensamiento basado en riesgo
 
 Viernes, 04 de septiembre de 2026
 
@@ -38,7 +44,9 @@ https://www.instagram.com/p/Db4sF1wMvVj/?igsh=MWw5bHh0NnluanJuaQ==
 
 ***
 
-# 13 Curso Porque migrar wmware a aws
+# 13 
+
+Curso Porque migrar wmware a aws
 
 19 Agosto
 
@@ -46,7 +54,9 @@ https://webinars.templet.io/escala/por-que-migrar-vmware-a-aws?fbclid=PAb21jcATq
 
 ***
 
-# 12 Curso de claude
+# 12
+
+ Curso de claude
 
 Este sábado. Elige tu horario.
 9:00 AM CDMX
