@@ -4,11 +4,18 @@ ULTIMA ACTUALIZACION 18 Agosto
 ***
 ***
 
+
+Tu Experiencia Vale Millones
+
+24 de Agosto
+
+https://seminario.carlaguillen.com/?utm_medium=paid&utm_source=ig&utm_id=120251294516930076&utm_content=120251308955950076&utm_term=120251294516940076&utm_campaign=120251294516930076&fbclid=PAb21jcATxiRpwZG9mAmV4dG4DYWVtATAAYWRpZAGrOCsQadMcc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnw96XewDtQs_S4dQLXEsIIaARBJOxbBUVL3IaZOauSPy2DAcDq1EHKbpzzbU_aem_qsjq84hHjcBpyEN7ycaOhA
+
+***
+
 Claude: claude para profesionales
 
-
 26 Agosto
-
 
 Inscripción:
 
