@@ -4,6 +4,29 @@ ULTIMA ACTUALIZACION 18 Agosto
 ***
 ***
 
+Claude: claude para profesionales
+
+
+26 Agosto
+
+
+Inscripción:
+
+https://www.ovosoftware.cl/claude?utm_medium=paid&utm_source=ig&utm_id=52640381607690&utm_content=52747055355890&utm_term=52747055356090&utm_campaign=52640381607690&fbclid=PAb21jcATxT41wZG9mAmV4dG4DYWVtATAAYWRpZAAAL_kuCKLac3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnqCkJV8q5cTi6Y3Io9pIltH_bezg9x8xLZ6XBJ4SeKtRuw42yRT77JWwzqqM_aem_VnXMDO2ipBbUWQrMmBI31A
+
+
+
+
+
+***
+
+Claude: claude para profesionales
+
+26 Agosto
+
+Inscripción:
+https://www.ovosoftware.cl/claude?utm_medium=paid&utm_source=ig&utm_id=52640381607690&utm_content=52747055355890&utm_term=52747055356090&utm_campaign=52640381607690&fbclid=PAb21jcATxT41wZG9mAmV4dG4DYWVtATAAYWRpZAAAL_kuCKLac3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnqCkJV8q5cTi6Y3Io9pIltH_bezg9x8xLZ6XBJ4SeKtRuw42yRT77JWwzqqM_aem_VnXMDO2ipBbUWQrMmBI31A
+
 
 
 ***
