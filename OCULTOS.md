@@ -4,7 +4,7 @@ ULTIMA ACTUALIZACION 18 Agosto
 ***
 ***
 
-
+Taller de negociación
 
 26 y 27 de Agosto
 
