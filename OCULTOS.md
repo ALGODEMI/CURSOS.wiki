@@ -1,5 +1,21 @@
 ***
 ***
+ULTIMA ACTUALIZACION 18 Agosto
+***
+***
+
+
+
+***
+
+Clase gratuita: Camino a la cumbre
+
+22 agosto
+
+https://camino.millonariosconscientes.eu/naranja?utm_source=facebook&utm_medium=paid_social&utm_campaign=camino-clase-gratis&utm_content=((ad.name%7D%7D&vk_source=paid_metaads&vk_ad_id=120250924650450220&utm_id=120250823982280220&utm_term=120250924650530220&fbclid=PAb21jcATxfjhwZG9mAmV4dG4DYWVtATAAYWRpZAGrN-NfElJMc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnrKRZH6VZrVidgOBKl3sMgY3xQ8acRFj_0DprQsLBD_jFtgGLsVe8HjvohaQ_aem_8CNFRIebJ8Pwl9nK163GyA
+
+***
+***
 ULTIMA ACTUALIZACION 14 Agosto
 ***
 ***
