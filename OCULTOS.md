@@ -1,3 +1,12 @@
+
+
+
+Curso de IA
+
+1, 2 y 3 de sept
+
+https://www.facebook.com/share/1AqBuQGgMa/
+
 ***
 ***
 ULTIMA ACTUALIZACION 18 Agosto
